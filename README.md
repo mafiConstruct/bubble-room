@@ -6,6 +6,12 @@ Play it in the browser: https://maficonstruct.itch.io/bubble-room
 
 Or download `index.html` and open it in a desktop browser.
 
+## Gameplay
+
+![Gameplay GIF](gameplay.gif)
+
+This GIF was recorded from an automated test run (a script played the game), not a person playing.
+
 ## Controls
 
 - A / D: move
