@@ -59,7 +59,7 @@ function step(){
  bub=bub.filter(b=>!b.dead);
  en.forEach(e=>{if(e.dead||e.in)return;e.vy+=.25;const ny=e.y+e.vy;const s=solidAt(e.x,ny,3,e.vy);
   if(s!==null&&e.y<=s+1){e.y=s;e.vy=0;const nx=e.x+e.vx*e.fast;
-   if(solidAt(nx+Math.sign(e.vx)*3,e.y+2,0,.1)===null||nx<4||nx>W-4)e.vx*=-1;else e.x=nx}else e.y=ny;if(e.y>260)e.y=-10;
+   if(solidAt(nx+Math.sign(e.vx)*3,e.y+1,0,1)===null||nx<4||nx>W-4)e.vx*=-1;else e.x=nx}else e.y=ny;if(e.y>260)e.y=-10;
   if(!inv&&Math.hypot(e.x-p.x,(e.y-6)-(p.y-6))<9){
    lives--;sfx('hurt');shake=8;flash=10;burst(p.x,p.y-6,'#f55',12);p.x=20;p.y=235;p.vy=0;p.ride=null;inv=90;if(lives<=0){state='over';sfx('over')}}});
  if(en.every(e=>e.dead)&&state=='play'){if(wave<2){wave++;spawn(wave)}else{state='clear';sfx('clear')}}}
